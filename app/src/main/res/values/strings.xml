@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">恶搞聊天</string>
+    <string name="disclaimer">本工具仅供娱乐恶搞使用，生成内容均为模拟，请勿用于欺骗或冒充他人。</string>
+</resources>

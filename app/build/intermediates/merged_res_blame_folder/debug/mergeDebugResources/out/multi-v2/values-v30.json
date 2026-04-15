@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.prank.wechat.app-mergeDebugResources-60:/values-v30/values-v30.xml",
+            "map": [
+                {
+                    "source": "/Users/gaoq-tech/.gradle/caches/8.11.1/transforms/74dae491f710889c2ae2dc3814b04505/transformed/material3-release/res/values-v30/values-v30.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "72",
+                        "endOffsets": "123"
+                    }
+                }
+            ]
+        }
+    ]
+}
